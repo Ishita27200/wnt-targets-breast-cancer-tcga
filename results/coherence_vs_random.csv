@@ -1,0 +1,7 @@
+group,n_tumours,wnt_mean_r,random_median_r,random_95th_r,empirical_p
+All tumours,844,0.07,0.01,0.062,0.039
+"All tumours, subtype removed",844,0.071,0.01,0.056,0.019
+Basal only,141,0.11,0.009,0.057,0.001
+Her2 only,67,0.028,0.009,0.061,0.268
+LumB only,192,0.048,0.006,0.052,0.07
+LumA only,421,0.085,0.01,0.063,0.024

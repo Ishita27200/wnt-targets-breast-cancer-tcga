@@ -1,0 +1,20 @@
+TCGA-BRCA generic WNT target score: summary
+==================================================
+Tumours analysed: 844 (normal-adjacent: 114)
+Genes in score (11): AXIN2, LGR5, NKD1, NOTUM, APCDD1, LEF1, TCF7, SP5, RNF43, ZNRF3, DKK1
+Genes dropped (low expression): none
+Genes missing from matrix: none
+
+Score by subtype
+  Kruskal-Wallis H = 67.0, p = 9.73e-14
+  Subtype explains 7% of score variation (eta^2 = 0.07)
+  Median score: Basal -0.04, Her2 0.08, LumB -0.15, LumA 0.12, Normal 0.25
+  Basal vs LumA Mann-Whitney p = 2.45e-03
+
+Coherence (mean pairwise Spearman r of the WNT genes vs random sets)
+  All tumours                      n= 844  WNT r=0.07  random median=0.01  random 95th=0.06  p=0.039
+  All tumours, subtype removed     n= 844  WNT r=0.07  random median=0.01  random 95th=0.06  p=0.019
+  Basal only                       n= 141  WNT r=0.11  random median=0.01  random 95th=0.06  p=0.001
+  Her2 only                        n=  67  WNT r=0.03  random median=0.01  random 95th=0.06  p=0.268
+  LumB only                        n= 192  WNT r=0.05  random median=0.01  random 95th=0.05  p=0.070
+  LumA only                        n= 421  WNT r=0.09  random median=0.01  random 95th=0.06  p=0.024
